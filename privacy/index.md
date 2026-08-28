@@ -61,7 +61,7 @@ Questions about this policy can be sent to [ahmed.f.gad@gmail.com](mailto:ahmed.
 
 ---
 
-<div dir="rtl" lang="ar">
+<div dir="rtl" lang="ar" markdown="1">
 
 # سياسة خصوصية تكملة
 
